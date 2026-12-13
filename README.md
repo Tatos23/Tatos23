@@ -10,7 +10,7 @@
 
 - 💬 Ask me about **ML Research and Human-Centered AI**
 
-- 📫 How to reach me **abdelrahmanmohamed237070@gmail.com**
+- 📫 How to reach me **a.ewida32@gmail.com**
 
 - ⚡ Fun fact **I love diving into code as much as I love diving into the pool 👨‍💻🏊‍♂️**
 
