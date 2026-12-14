@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Abdelrahman Ewida</h1>
-<h3 align="center">M.Sc. Student in AI & ML @ TU Darmstadt · Computer Engineering Graduate @ GUC · AI/ML Researcher</h3>
+<h3 align="center">M.Sc. Student in AI & ML @ TU Darmstadt · Computer Science and Engineering Graduate @ GUC · AI/ML Researcher</h3>
 
 <h3 align="left">📄 Publications</h3>
 
